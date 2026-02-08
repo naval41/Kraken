@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+data/browser-profile/
+data/octant.db
+data/octant.db-wal
+data/octant.db-shm
+*.log
+*.swp
+coverage/
+data/debug-*.png
+.DS_Store
